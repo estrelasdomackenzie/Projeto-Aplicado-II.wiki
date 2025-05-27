@@ -3,7 +3,7 @@
 **Natallia Rodrigues de Oliveira**  
 **Rafael Ferreira Eloi**
 
-# PROJETO APLICADO II
+PROJETO APLICADO II
 
 _Trabalho apresentado à disciplina Projeto Aplicado II do Curso de Tecnologia em Ciência de Dados da Universidade Presbiteriana Mackenzie, como requisito parcial para a obtenção de nota._  
 
